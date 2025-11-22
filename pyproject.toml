@@ -1,0 +1,14 @@
+[project]
+name = "radish"
+version = "0.1.0"
+description = "A toy Redis-like key-value store"
+requires-python = ">=3.8"
+dependencies = [
+    "flask>=3.0.0",
+    "pytest>=7.0.0",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
